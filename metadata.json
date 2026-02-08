@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QuizMaster AI & Analytics",
+  "description": "A comprehensive quiz platform that leverages Gemini AI to generate personalized assessments and provides deep performance analytics using Recharts. Track your mastery across subjects with interactive data visualizations.",
+  "requestFramePermissions": []
+}
